@@ -1,0 +1,38 @@
+Image,Health Score (%),Disease Score (%),Unclassified (%),Total Leaf Pixels,Interpretation
+apple_healthy_1.JPG,52.45,0.26,47.3,249473,Fair - The leaf shows moderate signs of stress or disease.
+apple_scab_1.JPG,38.57,7.9,53.53,250000,Poor - The leaf shows significant unhealthy regions.
+apple_scab_2.JPG,75.01,0.05,24.94,250000,Good - The leaf is mostly healthy with minor issues.
+blueberry_healthy_1.JPG,46.15,4.32,49.54,228229,Poor - The leaf shows significant unhealthy regions.
+blueberry_healthy_2.JPG,95.69,2.89,1.42,76892,Excellent - The leaf appears very healthy with minimal disease signs.
+blueberry_healthy_3.JPG,94.54,2.97,2.48,86505,Excellent - The leaf appears very healthy with minimal disease signs.
+grape_healthy_1.JPG,96.94,2.22,0.84,146053,Excellent - The leaf appears very healthy with minimal disease signs.
+grape_rot_1.JPG,73.86,12.12,14.02,180900,Good - The leaf is mostly healthy with minor issues.
+grape_rot_2.JPG,71.9,17.04,11.07,163309,Fair - The leaf shows moderate signs of stress or disease.
+pepper_bell_bacterial_spot_1.JPG,79.07,8.88,12.04,181578,Good - The leaf is mostly healthy with minor issues.
+pepper_bell_bacterial_spot_2.JPG,88.61,7.0,4.39,165588,Good - The leaf is mostly healthy with minor issues.
+pepper_bell_bacterial_spot_3.JPG,76.6,19.61,3.79,149997,Fair - The leaf shows moderate signs of stress or disease.
+pepper_bell_healthy_1.JPG,96.97,2.51,0.53,163187,Excellent - The leaf appears very healthy with minimal disease signs.
+pepper_bell_healthy_2.JPG,97.11,1.0,1.89,104663,Excellent - The leaf appears very healthy with minimal disease signs.
+pepper_bell_healthy_3.JPG,95.35,0.57,4.08,139893,Excellent - The leaf appears very healthy with minimal disease signs.
+potato_early_blight_1.JPG,79.44,18.13,2.44,160364,Fair - The leaf shows moderate signs of stress or disease.
+potato_early_blight_2.JPG,56.48,41.63,1.89,126669,Poor - The leaf shows significant unhealthy regions.
+potato_early_blight_3.JPG,58.9,11.61,29.49,219940,Fair - The leaf shows moderate signs of stress or disease.
+potato_healthy_1.JPG,77.37,1.04,21.59,165822,Good - The leaf is mostly healthy with minor issues.
+potato_healthy_2.JPG,68.1,3.63,28.27,201061,Fair - The leaf shows moderate signs of stress or disease.
+potato_healthy_3.JPG,73.12,2.5,24.38,184207,Good - The leaf is mostly healthy with minor issues.
+tomato_blight_1.JPG,50.95,3.91,45.14,179851,Fair - The leaf shows moderate signs of stress or disease.
+tomato_blight_2.JPG,88.54,10.12,1.35,178863,Good - The leaf is mostly healthy with minor issues.
+tomato_healthy_1.JPG,98.41,0.04,1.55,89566,Excellent - The leaf appears very healthy with minimal disease signs.
+tomato_healthy_2.JPG,42.13,4.2,53.67,231961,Poor - The leaf shows significant unhealthy regions.
+tomato_septoria_leaf_spot_1.JPG,26.65,51.31,22.05,88380,Critical - The leaf appears severely damaged or diseased.
+tomato_septoria_leaf_spot_2.JPG,55.66,15.9,28.44,153325,Fair - The leaf shows moderate signs of stress or disease.
+tomato_septoria_leaf_spot_3.JPG,82.19,16.68,1.12,126341,Fair - The leaf shows moderate signs of stress or disease.
+tomato_yellow_leaf_curl_virus_1.JPG,69.06,27.66,3.28,83749,Fair - The leaf shows moderate signs of stress or disease.
+tomato_yellow_leaf_curl_virus_2.JPG,84.62,13.93,1.45,142230,Good - The leaf is mostly healthy with minor issues.
+tomato_yellow_leaf_curl_virus_3.JPG,96.98,2.34,0.68,121725,Excellent - The leaf appears very healthy with minimal disease signs.
+
+SUMMARY STATISTICS
+Average Health Score,73.79%
+Min Health Score,26.65%
+Max Health Score,98.41%
+Average Disease Score,10.13%
